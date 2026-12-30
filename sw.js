@@ -1,5 +1,5 @@
 // Online-first. Do not cache authenticated API requests or responses.
-const CACHE = 'wasit-projects-shell-v3';
+const CACHE = 'wasit-projects-shell-v4';
 const ASSETS = ['index.html','config.js','manifest.webmanifest','icon-192.png','icon-512.png'];
 const urls = ASSETS.map(path => new URL(path, self.registration.scope).href);
 self.addEventListener('install', event => {
